@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "armworkbench"
+version = "0.1.0"
+description = "Analytical kinematics and trajectory planning for small four-axis servo manipulators."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Felipe Alvim Lehmkuhl de Souza"}]
+dependencies = []
+
+[project.scripts]
+armworkbench = "armworkbench:main"
+
+[tool.setuptools]
+py-modules = ["armworkbench"]
