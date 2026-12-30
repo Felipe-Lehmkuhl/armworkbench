@@ -1,0 +1,566 @@
+{
+  "gear_mesh": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      3.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      5.0,
+      0.0
+    ],
+    [
+      6.0,
+      0.0
+    ],
+    [
+      7.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      10.0,
+      0.0
+    ],
+    [
+      11.0,
+      0.0
+    ],
+    [
+      12.0,
+      0.0
+    ],
+    [
+      13.0,
+      0.0
+    ],
+    [
+      14.0,
+      0.0
+    ],
+    [
+      15.0,
+      0.0
+    ],
+    [
+      16.0,
+      0.0
+    ],
+    [
+      17.0,
+      0.0
+    ],
+    [
+      18.0,
+      0.0
+    ],
+    [
+      19.0,
+      0.0
+    ],
+    [
+      20.0,
+      0.0
+    ],
+    [
+      21.0,
+      0.0
+    ],
+    [
+      22.0,
+      0.0
+    ],
+    [
+      23.0,
+      0.0
+    ],
+    [
+      24.0,
+      0.0
+    ],
+    [
+      25.0,
+      0.0
+    ]
+  ],
+  "reference_collisions": [],
+  "disclaimer": "Sampled checks, not exhaustive dynamics/strength certification. Servo horns/ears simplified or omitted; physical alignment required.",
+  "tabletop_candidates": [
+    {
+      "absolute_wrist_angle": -57.0,
+      "jaw_height_above_table_mm": 0.3799394006188779,
+      "collisions": []
+    }
+  ],
+  "tabletop_pose": {
+    "geometric_angles_degrees": [
+      20,
+      -60,
+      -17.0
+    ],
+    "table_z_mm": -3,
+    "minimum_z_mm": {
+      "01_base_floor": 0.0,
+      "foot_(-77, -56)": -3.0,
+      "foot_(-77, 56)": -3.0,
+      "foot_(77, -56)": -3.0,
+      "foot_(77, 56)": -3.0,
+      "ring_post_(-28, -28)": 4.0,
+      "ring_post_(-28, 28)": 4.0,
+      "ring_post_(28, -28)": 4.0,
+      "ring_post_(28, 28)": 4.0,
+      "shelf_post_(-18.3, -13)": 4.0,
+      "shelf_post_(-18.3, 13)": 4.0,
+      "shelf_post_(38.7, -13)": 4.0,
+      "shelf_post_(38.7, 13)": 4.0,
+      "04_support_ring": 47.0,
+      "05_base_servo_shelf": 28.2,
+      "06_turntable": 50.0,
+      "08_Futaba_horn_clamp": 45.0,
+      "09_shoulder_cradle": 56.0,
+      "10_shoulder_outer_bearing": 56.0,
+      "deck_foot_screw_(-20, 14)": 51.0,
+      "deck_foot_nut_(-20, 14)": 50.15,
+      "deck_foot_screw_(20, 14)": 51.0,
+      "deck_foot_nut_(20, 14)": 50.15,
+      "deck_foot_screw_(-14, -34)": 51.0,
+      "deck_foot_nut_(-14, -34)": 50.15,
+      "deck_foot_screw_(14, -34)": 51.0,
+      "deck_foot_nut_(14, -34)": 50.15,
+      "clip_90": 53.7,
+      "retainer_screw_90": 43.7,
+      "retainer_nut_90": 43.8,
+      "retainer_washer_90": 53.0,
+      "clip_180": 53.7,
+      "retainer_screw_180": 43.7,
+      "retainer_nut_180": 43.8,
+      "retainer_washer_180": 53.0,
+      "clip_270": 53.7,
+      "retainer_screw_270": 43.7,
+      "retainer_nut_270": 43.8,
+      "retainer_washer_270": 53.0,
+      "12_upper_link_70mm": 60.0,
+      "13_forearm_55mm": 46.056,
+      "17_wrist_corner": 37.724,
+      "11_Futaba_hollow_support_pin": 68.007,
+      "elbow_pin": 87.093,
+      "elbow_clamp": 87.093,
+      "wrist_pin": 48.12,
+      "wrist_clamp": 48.12,
+      "shoulder_clamp": 68.007,
+      "shoulder_clamp_screw_-23": 69.934,
+      "shoulder_clamp_nut_-23": 69.438,
+      "shoulder_clamp_washer_-23": 69.634,
+      "shoulder_clamp_screw_23": 85.666,
+      "shoulder_clamp_nut_23": 85.171,
+      "shoulder_clamp_washer_23": 85.366,
+      "elbow_clamp_screw_-19": 113.954,
+      "elbow_clamp_nut_-19": 113.459,
+      "elbow_clamp_washer_-19": 113.654,
+      "elbow_clamp_screw_19": 89.528,
+      "elbow_clamp_nut_19": 89.033,
+      "elbow_clamp_washer_19": 89.228,
+      "wrist_clamp_screw_-19": 82.323,
+      "wrist_clamp_nut_-19": 82.179,
+      "wrist_clamp_washer_-19": 82.023,
+      "wrist_clamp_screw_19": 50.453,
+      "wrist_clamp_nut_19": 50.31,
+      "wrist_clamp_washer_19": 50.153,
+      "elbow_bridge": 84.002,
+      "wrist_bridge": 58.588,
+      "18_gripper_palm": 9.623,
+      "19_driven_geared_jaw": -2.62,
+      "20_passive_geared_jaw": -2.62,
+      "gripper_clamp": 13.138,
+      "gripper_clamp_screw_-19": 43.985,
+      "gripper_clamp_nut_-19": 49.661,
+      "gripper_clamp_screw_19": 13.201,
+      "gripper_clamp_nut_19": 18.878,
+      "gear_sleeve": 32.464,
+      "gear_washer_17.3": 30.787,
+      "gear_washer_21.0": 32.802,
+      "gear_shim": 29.698,
+      "passive_axle_screw": 21.513,
+      "passive_axle_nut": 34.76,
+      "base_S3003": 4.0,
+      "shoulder_S3003": 71.1,
+      "elbow_SG90": 97.157,
+      "wrist_SG90": 53.988,
+      "gripper_SG90": 13.035
+    },
+    "not_servo_commands": true,
+    "collisions": []
+  },
+  "yaw_samples": [
+    {
+      "pose": "raised",
+      "yaw": -60,
+      "collisions": []
+    },
+    {
+      "pose": "raised",
+      "yaw": -30,
+      "collisions": []
+    },
+    {
+      "pose": "raised",
+      "yaw": 0,
+      "collisions": []
+    },
+    {
+      "pose": "raised",
+      "yaw": 30,
+      "collisions": []
+    },
+    {
+      "pose": "raised",
+      "yaw": 60,
+      "collisions": []
+    },
+    {
+      "pose": "tabletop",
+      "yaw": -60,
+      "collisions": []
+    },
+    {
+      "pose": "tabletop",
+      "yaw": -30,
+      "collisions": []
+    },
+    {
+      "pose": "tabletop",
+      "yaw": 0,
+      "collisions": []
+    },
+    {
+      "pose": "tabletop",
+      "yaw": 30,
+      "collisions": []
+    },
+    {
+      "pose": "tabletop",
+      "yaw": 60,
+      "collisions": []
+    }
+  ],
+  "path_samples": [
+    {
+      "angles": [
+        45.0,
+        -65.0,
+        20.0
+      ],
+      "collisions": []
+    },
+    {
+      "angles": [
+        40.0,
+        -64.0,
+        12.6
+      ],
+      "collisions": []
+    },
+    {
+      "angles": [
+        35.0,
+        -63.0,
+        5.199999999999999
+      ],
+      "collisions": []
+    },
+    {
+      "angles": [
+        30.0,
+        -62.0,
+        -2.200000000000003
+      ],
+      "collisions": []
+    },
+    {
+      "angles": [
+        25.0,
+        -61.0,
+        -9.600000000000001
+      ],
+      "collisions": []
+    },
+    {
+      "angles": [
+        20.0,
+        -60.0,
+        -17.0
+      ],
+      "collisions": []
+    }
+  ],
+  "static_estimates": {
+    "elbow": {
+      "mass_g": 63.13,
+      "gravity_torque_kg_cm": 0.458,
+      "components": [
+        {
+          "name": "13_forearm_55mm",
+          "g": 6.31,
+          "x_mm": 93.68
+        },
+        {
+          "name": "17_wrist_corner",
+          "g": 5.22,
+          "x_mm": 137.11
+        },
+        {
+          "name": "wrist_pin",
+          "g": 1.47,
+          "x_mm": 125.0
+        },
+        {
+          "name": "wrist_clamp",
+          "g": 0.8,
+          "x_mm": 125.0
+        },
+        {
+          "name": "wrist_bridge",
+          "g": 6.94,
+          "x_mm": 104.01
+        },
+        {
+          "name": "18_gripper_palm",
+          "g": 8.62,
+          "x_mm": 172.83
+        },
+        {
+          "name": "19_driven_geared_jaw",
+          "g": 3.41,
+          "x_mm": 184.35
+        },
+        {
+          "name": "20_passive_geared_jaw",
+          "g": 3.2,
+          "x_mm": 184.8
+        },
+        {
+          "name": "gripper_clamp",
+          "g": 0.8,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_sleeve",
+          "g": 0.11,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_washer_17.3",
+          "g": 0.04,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_washer_21.0",
+          "g": 0.04,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_shim",
+          "g": 0.17,
+          "x_mm": 177.5
+        },
+        {
+          "name": "wrist_SG90",
+          "g": 9.0,
+          "x_mm": 130.5
+        },
+        {
+          "name": "gripper_SG90",
+          "g": 9.0,
+          "x_mm": 177.5
+        }
+      ],
+      "unmodelled_fastener_allowance_g": 8
+    },
+    "shoulder": {
+      "mass_g": 97.21,
+      "gravity_torque_kg_cm": 1.024,
+      "components": [
+        {
+          "name": "12_upper_link_70mm",
+          "g": 8.95,
+          "x_mm": 24.76
+        },
+        {
+          "name": "13_forearm_55mm",
+          "g": 6.31,
+          "x_mm": 93.68
+        },
+        {
+          "name": "17_wrist_corner",
+          "g": 5.22,
+          "x_mm": 137.11
+        },
+        {
+          "name": "11_Futaba_hollow_support_pin",
+          "g": 1.94,
+          "x_mm": -0.0
+        },
+        {
+          "name": "elbow_pin",
+          "g": 1.47,
+          "x_mm": 70.0
+        },
+        {
+          "name": "elbow_clamp",
+          "g": 0.8,
+          "x_mm": 70.0
+        },
+        {
+          "name": "wrist_pin",
+          "g": 1.47,
+          "x_mm": 125.0
+        },
+        {
+          "name": "wrist_clamp",
+          "g": 0.8,
+          "x_mm": 125.0
+        },
+        {
+          "name": "shoulder_clamp",
+          "g": 0.99,
+          "x_mm": -0.0
+        },
+        {
+          "name": "elbow_bridge",
+          "g": 6.94,
+          "x_mm": 49.01
+        },
+        {
+          "name": "wrist_bridge",
+          "g": 6.94,
+          "x_mm": 104.01
+        },
+        {
+          "name": "18_gripper_palm",
+          "g": 8.62,
+          "x_mm": 172.83
+        },
+        {
+          "name": "19_driven_geared_jaw",
+          "g": 3.41,
+          "x_mm": 184.35
+        },
+        {
+          "name": "20_passive_geared_jaw",
+          "g": 3.2,
+          "x_mm": 184.8
+        },
+        {
+          "name": "gripper_clamp",
+          "g": 0.8,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_sleeve",
+          "g": 0.11,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_washer_17.3",
+          "g": 0.04,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_washer_21.0",
+          "g": 0.04,
+          "x_mm": 177.5
+        },
+        {
+          "name": "gear_shim",
+          "g": 0.17,
+          "x_mm": 177.5
+        },
+        {
+          "name": "elbow_SG90",
+          "g": 9.0,
+          "x_mm": 75.5
+        },
+        {
+          "name": "wrist_SG90",
+          "g": 9.0,
+          "x_mm": 130.5
+        },
+        {
+          "name": "gripper_SG90",
+          "g": 9.0,
+          "x_mm": 177.5
+        }
+      ],
+      "unmodelled_fastener_allowance_g": 12
+    },
+    "notes": "Solid CAD PLA at1.24g/cm3 + nominal9g per micro + allowances. Excludes cable drag, acceleration, friction, horn weight variation and payload. Stall torque is NOT usable continuous capacity."
+  },
+  "stock_horn_centre_screws_retained": 5,
+  "turntable_foot_bolt_tip_min_z": 51,
+  "static_balance": [
+    {
+      "yaw": -60,
+      "mass_with_partial_fasteners_no_electronics_g": 327.0,
+      "COM_xy_mm": [
+        7.45,
+        -32.68
+      ],
+      "margin_to_foot_centre_rectangle_mm": 23.32
+    },
+    {
+      "yaw": 0,
+      "mass_with_partial_fasteners_no_electronics_g": 327.0,
+      "COM_xy_mm": [
+        32.7,
+        -11.06
+      ],
+      "margin_to_foot_centre_rectangle_mm": 44.3
+    },
+    {
+      "yaw": 60,
+      "mass_with_partial_fasteners_no_electronics_g": 327.0,
+      "COM_xy_mm": [
+        26.61,
+        21.62
+      ],
+      "margin_to_foot_centre_rectangle_mm": 34.38
+    }
+  ],
+  "balance_limitations": "Base floor weight reduced to55% of solid volume, other printed CAD100%, simplified motor masses and partial hardware. Empty arm, level non-slip surface only. Excludes accelerations, payload, battery, cables, remaining fasteners or shocks. Secure power hardware low; physical tipping test required.",
+  "gear_engagement_check": [
+    {
+      "passive_phase_error_degrees": -3,
+      "tooth_interference_mm3": 3.7901
+    },
+    {
+      "passive_phase_error_degrees": 0,
+      "tooth_interference_mm3": 0.0
+    },
+    {
+      "passive_phase_error_degrees": 3,
+      "tooth_interference_mm3": 3.7901
+    }
+  ]
+}

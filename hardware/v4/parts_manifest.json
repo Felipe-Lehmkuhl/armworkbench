@@ -1,0 +1,758 @@
+{
+  "01_base_floor": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Flat bed. Side trays for secured ballast/power/electronics; universal strap slots, no assumed battery or ESP32 dimensions.",
+    "size_mm": [
+      176.0,
+      146.0,
+      7.0
+    ],
+    "volume_mm3": 99266.69161631625,
+    "estimated_solid_PLA_g": 123.09,
+    "mesh": {
+      "watertight": true,
+      "triangles": 7724,
+      "signed_volume_mm3": 99266.99,
+      "consistent_winding": true
+    }
+  },
+  "02_ring_post_43mm": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Two D3 nuts slide in SIDE windows, with2 mm end retaining walls; D3 L10 screws from floor/ring.",
+    "size_mm": [
+      12.0,
+      12.0,
+      43.0
+    ],
+    "volume_mm3": 4138.229751351293,
+    "estimated_solid_PLA_g": 5.13,
+    "mesh": {
+      "watertight": true,
+      "triangles": 2296,
+      "signed_volume_mm3": 4136.46,
+      "consistent_winding": true
+    }
+  },
+  "03_servo_shelf_post_24p2mm": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Nominal shelf underside 28.2 mm. Raise shelf with optional shims to align stock horn to ring.",
+    "size_mm": [
+      12.0,
+      12.0,
+      24.2
+    ],
+    "volume_mm3": 2182.688855456561,
+    "estimated_solid_PLA_g": 2.71,
+    "mesh": {
+      "watertight": true,
+      "triangles": 2296,
+      "signed_volume_mm3": 2181.71,
+      "consistent_winding": true
+    }
+  },
+  "04_support_ring": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Top at 50 mm. Dry sliding bearing; sand only burrs, do not glue to turntable.",
+    "size_mm": [
+      108.0,
+      126.0,
+      6.0
+    ],
+    "volume_mm3": 10792.774789812176,
+    "estimated_solid_PLA_g": 13.38,
+    "mesh": {
+      "watertight": true,
+      "triangles": 6086,
+      "signed_volume_mm3": 10789.77,
+      "consistent_winding": true
+    }
+  },
+  "05_base_servo_shelf": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Preserved 47 mm mounting pitch. Shelf connection slots adjust longitudinal shaft registration by +/-1.8 mm.",
+    "size_mm": [
+      68.0,
+      36.0,
+      2.4
+    ],
+    "volume_mm3": 3373.5273068376073,
+    "estimated_solid_PLA_g": 4.18,
+    "mesh": {
+      "watertight": true,
+      "triangles": 4176,
+      "signed_volume_mm3": 3373.6,
+      "consistent_winding": true
+    }
+  },
+  "06_turntable": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Four raised feet clear yaw clips; underside nut pockets keep shoulder-foot fasteners above bearing ring. D3 L8 screws ONLY at these four feet. Ring/horn meet underside without preload.",
+    "size_mm": [
+      88.0,
+      88.0,
+      6.0
+    ],
+    "volume_mm3": 18248.21314846749,
+    "estimated_solid_PLA_g": 22.63,
+    "mesh": {
+      "watertight": true,
+      "triangles": 8232,
+      "signed_volume_mm3": 18240.31,
+      "consistent_winding": true
+    }
+  },
+  "07_turntable_retainer": {
+    "quantity": 3,
+    "folder": "STL",
+    "note": "Outside bolt end overhangs turntable rim. Add one 0.7 mm washer UNDER clip at bolt to leave clearance; never squeeze deck.",
+    "size_mm": [
+      19.0,
+      9.0,
+      2.0
+    ],
+    "volume_mm3": 323.841594462251,
+    "estimated_solid_PLA_g": 0.4,
+    "mesh": {
+      "watertight": true,
+      "triangles": 520,
+      "signed_volume_mm3": 323.85,
+      "consistent_winding": true
+    }
+  },
+  "08_Futaba_horn_clamp": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Identical successful 9 mm hub clearance and +/-23 mm fastening centres.",
+    "size_mm": [
+      54.0,
+      14.0,
+      2.0
+    ],
+    "volume_mm3": 797.1956306949119,
+    "estimated_solid_PLA_g": 0.99,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1856,
+      "signed_volume_mm3": 797.19,
+      "consistent_winding": true
+    }
+  },
+  "09_shoulder_cradle": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Preserved Futaba opening and slots, axis25 mm above raised feet. Base flat on bed; supports beneath aperture roof.",
+    "size_mm": [
+      68.0,
+      33.9,
+      43.0
+    ],
+    "volume_mm3": 10716.716436805551,
+    "estimated_solid_PLA_g": 13.29,
+    "mesh": {
+      "watertight": true,
+      "triangles": 3212,
+      "signed_volume_mm3": 10716.78,
+      "consistent_winding": true
+    }
+  },
+  "10_shoulder_outer_bearing": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Slide along deck to align pin. 12.5 mm bearing for12 mm pin. Foot on bed; local supports for bore roof.",
+    "size_mm": [
+      40.0,
+      12.0,
+      33.0
+    ],
+    "volume_mm3": 2682.7293942941983,
+    "estimated_solid_PLA_g": 3.33,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1568,
+      "signed_volume_mm3": 2682.9,
+      "consistent_winding": true
+    }
+  },
+  "11_Futaba_hollow_support_pin": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Shares shoulder horn-clamp bolts. Hollow centre preserves screwdriver access.",
+    "size_mm": [
+      54.0,
+      16.0,
+      14.0
+    ],
+    "volume_mm3": 1566.234814966681,
+    "estimated_solid_PLA_g": 1.94,
+    "mesh": {
+      "watertight": true,
+      "triangles": 2384,
+      "signed_volume_mm3": 1565.9,
+      "consistent_winding": true
+    }
+  },
+  "12_upper_link_70mm": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Shoulder plate + validated SG90 elbow mount; 70 mm nominal axis pitch. Body-centred mount dimensions retained.",
+    "size_mm": [
+      120.5,
+      42.0,
+      7.4
+    ],
+    "volume_mm3": 7213.942528184466,
+    "estimated_solid_PLA_g": 8.95,
+    "mesh": {
+      "watertight": true,
+      "triangles": 6152,
+      "signed_volume_mm3": 7212.78,
+      "consistent_winding": true
+    }
+  },
+  "13_forearm_55mm": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Elbow plate + validated SG90 wrist mount. Short distal link limits SG90 elbow torque.",
+    "size_mm": [
+      102.5,
+      32.0,
+      7.4
+    ],
+    "volume_mm3": 5087.707458477009,
+    "estimated_solid_PLA_g": 6.31,
+    "mesh": {
+      "watertight": true,
+      "triangles": 6112,
+      "signed_volume_mm3": 5087.12,
+      "consistent_winding": true
+    }
+  },
+  "14_SG90_horn_clamp": {
+    "quantity": 3,
+    "folder": "STL",
+    "note": "Two arm joints plus gripper. Same 7.5 mm centre and +/-19 mm bolt centres as tested.",
+    "size_mm": [
+      46.0,
+      11.0,
+      2.0
+    ],
+    "volume_mm3": 642.4584426049893,
+    "estimated_solid_PLA_g": 0.8,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1792,
+      "signed_volume_mm3": 642.47,
+      "consistent_winding": true
+    }
+  },
+  "15_SG90_hollow_support_pin": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Elbow and wrist; OD10 mm, bore5.5, 8 mm pin projection.",
+    "size_mm": [
+      46.0,
+      14.0,
+      10.0
+    ],
+    "volume_mm3": 1187.165719455528,
+    "estimated_solid_PLA_g": 1.47,
+    "mesh": {
+      "watertight": true,
+      "triangles": 2360,
+      "signed_volume_mm3": 1186.94,
+      "consistent_winding": true
+    }
+  },
+  "16_SG90_outer_bearing_bridge": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Bridge slides +/-1.8 mm in link direction. Raise foot with shims if pin is too high. Leave 0.3-0.8 mm axial gap, never clamp rotating plate.",
+    "size_mm": [
+      42.0,
+      27.0,
+      22.0
+    ],
+    "volume_mm3": 5594.513407469592,
+    "estimated_solid_PLA_g": 6.94,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1832,
+      "signed_volume_mm3": 5594.41,
+      "consistent_winding": true
+    }
+  },
+  "17_wrist_corner": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "End flange already on bed; two D3 L10 connect palm. Local supports for horizontal holes/curved rim if needed.",
+    "size_mm": [
+      24.0,
+      32.0,
+      55.5
+    ],
+    "volume_mm3": 4211.703129296735,
+    "estimated_solid_PLA_g": 5.22,
+    "mesh": {
+      "watertight": true,
+      "triangles": 5036,
+      "signed_volume_mm3": 4211.06,
+      "consistent_winding": true
+    }
+  },
+  "18_gripper_palm": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Rear wall side on bed. Support aperture roof and horizontal axle tower. Tower top15.3;2 mm shim+0.7 washer set gear plane18 mm; adjust to actual horn.",
+    "size_mm": [
+      58.0,
+      27.3,
+      40.0
+    ],
+    "volume_mm3": 6951.914666903757,
+    "estimated_solid_PLA_g": 8.62,
+    "mesh": {
+      "watertight": true,
+      "triangles": 3136,
+      "signed_volume_mm3": 6951.59,
+      "consistent_winding": true
+    }
+  },
+  "19_driven_geared_jaw": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Flat. Matched24T,module1.25,20deg pressure angle. Neutral teeth already phased; do NOT add extra half-tooth rotation.",
+    "size_mm": [
+      32.5,
+      66.3,
+      3.0
+    ],
+    "volume_mm3": 2749.323354037543,
+    "estimated_solid_PLA_g": 3.41,
+    "mesh": {
+      "watertight": true,
+      "triangles": 6632,
+      "signed_volume_mm3": 2749.26,
+      "consistent_winding": true
+    }
+  },
+  "20_passive_geared_jaw": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Flat. Matched24T,module1.25,20deg pressure angle. Neutral teeth already phased; do NOT add extra half-tooth rotation.",
+    "size_mm": [
+      32.31,
+      59.15,
+      3.0
+    ],
+    "volume_mm3": 2582.1947203547684,
+    "estimated_solid_PLA_g": 3.2,
+    "mesh": {
+      "watertight": true,
+      "triangles": 2784,
+      "signed_volume_mm3": 2582.23,
+      "consistent_winding": true
+    }
+  },
+  "21_passive_gear_sleeve": {
+    "quantity": 1,
+    "folder": "STL",
+    "note": "Smooth OD6 bearing surface through passive gear; D3 bolt clamps sleeve, NOT gear. Two washers and 0.2 mm axial running gap.",
+    "size_mm": [
+      6.0,
+      6.0,
+      4.6
+    ],
+    "volume_mm3": 88.29760312179471,
+    "estimated_solid_PLA_g": 0.11,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 88.26,
+      "consistent_winding": true
+    }
+  },
+  "22_passive_gear_washer": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "OD10 ID6.4; above and below passive gear on smooth sleeve.",
+    "size_mm": [
+      10.0,
+      10.0,
+      0.7
+    ],
+    "volume_mm3": 32.45893529688968,
+    "estimated_solid_PLA_g": 0.04,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 32.45,
+      "consistent_winding": true
+    }
+  },
+  "23_floor_foot": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Peg into corner12x5 slots; 3 mm pad clears underside Phillips heads. A dab of hot glue may retain it; anti-slip mat optional.",
+    "size_mm": [
+      18.0,
+      12.0,
+      6.8
+    ],
+    "volume_mm3": 805.5442955224618,
+    "estimated_solid_PLA_g": 1.0,
+    "mesh": {
+      "watertight": true,
+      "triangles": 524,
+      "signed_volume_mm3": 805.52,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_axle_shim_0p5": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under passive sleeve; plane adjustment, not all used.",
+    "size_mm": [
+      10.0,
+      10.0,
+      0.5
+    ],
+    "volume_mm3": 34.73030678543516,
+    "estimated_solid_PLA_g": 0.04,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 34.72,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_bridge_shim_0p5": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Optional under SG90 bearing bridge foot.",
+    "size_mm": [
+      12.0,
+      22.0,
+      0.5
+    ],
+    "volume_mm3": 110.68079723112547,
+    "estimated_solid_PLA_g": 0.14,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1044,
+      "signed_volume_mm3": 110.68,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_shelf_shim_0p5": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under four shelf corners; same stack at each corner.",
+    "size_mm": [
+      12.0,
+      12.0,
+      0.5
+    ],
+    "volume_mm3": 52.00906638017903,
+    "estimated_solid_PLA_g": 0.06,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 51.99,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_axle_shim_1p0": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under passive sleeve; plane adjustment, not all used.",
+    "size_mm": [
+      10.0,
+      10.0,
+      1.0
+    ],
+    "volume_mm3": 69.46061357087032,
+    "estimated_solid_PLA_g": 0.09,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 69.43,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_bridge_shim_1p0": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Optional under SG90 bearing bridge foot.",
+    "size_mm": [
+      12.0,
+      22.0,
+      1.0
+    ],
+    "volume_mm3": 221.36159446225093,
+    "estimated_solid_PLA_g": 0.27,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1044,
+      "signed_volume_mm3": 221.37,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_shelf_shim_1p0": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under four shelf corners; same stack at each corner.",
+    "size_mm": [
+      12.0,
+      12.0,
+      1.0
+    ],
+    "volume_mm3": 104.01813276035806,
+    "estimated_solid_PLA_g": 0.13,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 103.98,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_axle_shim_2p0": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under passive sleeve; plane adjustment, not all used.",
+    "size_mm": [
+      10.0,
+      10.0,
+      2.0
+    ],
+    "volume_mm3": 138.92122714174064,
+    "estimated_solid_PLA_g": 0.17,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 138.86,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_bridge_shim_2p0": {
+    "quantity": 2,
+    "folder": "STL",
+    "note": "Optional under SG90 bearing bridge foot.",
+    "size_mm": [
+      12.0,
+      22.0,
+      2.0
+    ],
+    "volume_mm3": 442.72318892450187,
+    "estimated_solid_PLA_g": 0.55,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1044,
+      "signed_volume_mm3": 442.74,
+      "consistent_winding": true
+    }
+  },
+  "OPTION_shelf_shim_2p0": {
+    "quantity": 4,
+    "folder": "STL",
+    "note": "Optional under four shelf corners; same stack at each corner.",
+    "size_mm": [
+      12.0,
+      12.0,
+      2.0
+    ],
+    "volume_mm3": 208.0362655207161,
+    "estimated_solid_PLA_g": 0.26,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 207.95,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D3_L8": {
+    "quantity": 4,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      6.4,
+      6.4,
+      10.5
+    ],
+    "volume_mm3": 118.46074189633251,
+    "estimated_solid_PLA_g": 0.15,
+    "mesh": {
+      "watertight": true,
+      "triangles": 13826,
+      "signed_volume_mm3": 118.42,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D3_L10": {
+    "quantity": 25,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      6.4,
+      6.4,
+      12.5
+    ],
+    "volume_mm3": 129.87968031282716,
+    "estimated_solid_PLA_g": 0.16,
+    "mesh": {
+      "watertight": true,
+      "triangles": 16480,
+      "signed_volume_mm3": 129.83,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D3_L12": {
+    "quantity": 15,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      6.4,
+      6.4,
+      14.5
+    ],
+    "volume_mm3": 141.29870494691548,
+    "estimated_solid_PLA_g": 0.18,
+    "mesh": {
+      "watertight": true,
+      "triangles": 18912,
+      "signed_volume_mm3": 141.25,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D3_L14": {
+    "quantity": 8,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      6.4,
+      6.4,
+      16.5
+    ],
+    "volume_mm3": 152.71872976791337,
+    "estimated_solid_PLA_g": 0.19,
+    "mesh": {
+      "watertight": true,
+      "triangles": 23176,
+      "signed_volume_mm3": 152.62,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D3_L28": {
+    "quantity": 1,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      6.4,
+      6.4,
+      30.5
+    ],
+    "volume_mm3": 232.7132238529816,
+    "estimated_solid_PLA_g": 0.29,
+    "mesh": {
+      "watertight": true,
+      "triangles": 44140,
+      "signed_volume_mm3": 232.52,
+      "consistent_winding": true
+    }
+  },
+  "Phillips_D2_L10": {
+    "quantity": 6,
+    "folder": "FASTENERS",
+    "note": "Custom 0.8 mm pitch, not ISO metric. Length below head. Same tested thread and cross recess.",
+    "size_mm": [
+      4.8,
+      4.8,
+      12.5
+    ],
+    "volume_mm3": 65.20924428735445,
+    "estimated_solid_PLA_g": 0.08,
+    "mesh": {
+      "watertight": true,
+      "triangles": 15818,
+      "signed_volume_mm3": 65.18,
+      "consistent_winding": true
+    }
+  },
+  "Nut_D3": {
+    "quantity": 53,
+    "folder": "FASTENERS",
+    "note": "Custom matching printed nut; 16 D3 captive in base posts.",
+    "size_mm": [
+      7.51,
+      6.5,
+      3.2
+    ],
+    "volume_mm3": 93.62971443076265,
+    "estimated_solid_PLA_g": 0.12,
+    "mesh": {
+      "watertight": true,
+      "triangles": 4992,
+      "signed_volume_mm3": 93.64,
+      "consistent_winding": true
+    }
+  },
+  "Nut_D2": {
+    "quantity": 6,
+    "folder": "FASTENERS",
+    "note": "Custom matching printed nut; 16 D3 captive in base posts.",
+    "size_mm": [
+      6.0,
+      5.2,
+      3.2
+    ],
+    "volume_mm3": 63.51174731062518,
+    "estimated_solid_PLA_g": 0.08,
+    "mesh": {
+      "watertight": true,
+      "triangles": 5128,
+      "signed_volume_mm3": 63.52,
+      "consistent_winding": true
+    }
+  },
+  "Washer_D3": {
+    "quantity": 17,
+    "folder": "FASTENERS",
+    "note": "8 Futaba ears +3 under retaining clips +6 under shoulder/elbow/wrist clamp bolt heads.",
+    "size_mm": [
+      7.0,
+      7.0,
+      0.7
+    ],
+    "volume_mm3": 20.583715066320327,
+    "estimated_solid_PLA_g": 0.03,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 20.58,
+      "consistent_winding": true
+    }
+  },
+  "Washer_D2": {
+    "quantity": 6,
+    "folder": "FASTENERS",
+    "note": "One per micro mounting ear.",
+    "size_mm": [
+      5.2,
+      5.2,
+      0.7
+    ],
+    "volume_mm3": 11.699291041968387,
+    "estimated_solid_PLA_g": 0.01,
+    "mesh": {
+      "watertight": true,
+      "triangles": 1008,
+      "signed_volume_mm3": 11.69,
+      "consistent_winding": true
+    }
+  }
+}
